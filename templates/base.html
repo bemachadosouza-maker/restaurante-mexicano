@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Guadalajara Grill-Restaurante{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="brand">
+            <a href="/">🌮Guadalajara Grill</a>
+        </div>
+        <div class="nav-links">
+            <a href="/">cardápio</a>
+            <a href="/pedidos">Pedidos & Cozinha</a>
+            <a href="/cadastro" class="btn-destaque">+ Novo Prato</a>
+        </div>
+        <main class="container">
+            {% with msgs = get flashed_messagens(with_categories=true) %}
+                {% if msgs %}
+                    {% for cat, msg in mgs %}
+                        <div class="alerta" "{{ cat }}" >{{ msg }}</div>
+                            {% endfor %}
+                        {% endif %}
+                    {% endwith %}
+                    {% block conteudo %}{% endblock %}
+        </main>
+        <footer class="footer">
+            <p>Guadalajara Grill Restaurante &copy; <span id="ano"></span> - Projeto web com Python, Flask e SQlite</p>
+        </footer>
+
+        <script>
+            document.getElementById("ano").textContent = new Date().getFullYear();
+        </script>
+    </nav>
+
+</body>
+</html>

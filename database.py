@@ -42,7 +42,7 @@ def popular_iniciais():
     if total == 0:
         iniciais = [
             (
-                "Smash Burger Artesanal",
+                "Comida Italiana",
                 "Lanches",
                 "Dois blends de 100g, cheddar cremoso, bacon crocante e maionese da casa no pão brioche.",
                 34.90,
@@ -50,8 +50,8 @@ def popular_iniciais():
                 1
             ),
             (
-                "Pizza Margherita Napoletana",
-                "Pizzas",
+                "Quesadilla",
+                "lanches",
                 "Molho de tomate pelati, mussarela de búfala, manjericão fresco e azeite extravirgem.",
                 52.00,
                 "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600",
